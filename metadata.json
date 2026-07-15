@@ -1,0 +1,6 @@
+{
+  "name": "DataFlow Explained",
+  "description": "An interactive, visually animated educational landing page that teaches database and backend concepts to beginners using diagrams and real-life analogies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
